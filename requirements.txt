@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-openai
+openai
+requests
+pandas
+numpy
+matplotlib
+pdfplumber
+pillow
+pytesseract

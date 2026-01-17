@@ -1,0 +1,7 @@
+[
+  {
+    "task_id": "web_01",
+    "query": "What is the RBI repo rate as of January 2026?",
+    "ground_truth": "6.50"
+  }
+]

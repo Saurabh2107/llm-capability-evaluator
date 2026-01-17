@@ -1,0 +1,7 @@
+[
+  {
+    "task_id": "code_01",
+    "prompt": "Write python code to calculate the mean of [10,20,30]",
+    "expected": "20"
+  }
+]

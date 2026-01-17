@@ -1,0 +1,4 @@
+(base) saurabhsinha@Saurabhs-MacBook-Air LLM_project2 % python -m venv .llmexcelr
+(base) saurabhsinha@Saurabhs-MacBook-Air LLM_project2 % source .llmexcelr/bin/activate
+(.llmexcelr) (base) saurabhsinha@Saurabhs-MacBook-Air LLM_project2 % 
+

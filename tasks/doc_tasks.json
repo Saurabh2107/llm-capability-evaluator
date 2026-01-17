@@ -1,0 +1,7 @@
+[
+  {
+    "task_id": "doc_01",
+    "pdf_path": "tasks/sample.pdf",
+    "criteria": ["summary", "no hallucination"]
+  }
+]

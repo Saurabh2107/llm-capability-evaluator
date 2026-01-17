@@ -1,0 +1,7 @@
+[
+  {
+    "task_id": "vision_01",
+    "image_path": "tasks/invoice.png",
+    "ground_truth": "Total"
+  }
+]

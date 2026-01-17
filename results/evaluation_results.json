@@ -1,0 +1,44 @@
+{
+  "results": {
+    "web_results": [
+      {
+        "task_id": "web_01",
+        "output": "As of January 2026, the Reserve Bank of India's (RBI) repo rate is 5.25%. This rate was lowered by 25 basis points during the RBI's monetary policy meeting in December 2025, reflecting a strategy to manage liquidity and control inflation in the economy ([BankBazaar](https://www.bankbazaar.com/home-loan/repo-rate.html), [Trading Economics](https://tradingeconomics.com/india/interest-rate)).",
+        "ground_truth": "6.50",
+        "latency": 3.565239667892456
+      }
+    ],
+    "code_results": [
+      {
+        "task_id": "code_01",
+        "output": "You can calculate the mean of a list of numbers in Python using the built-in `sum()` function and the `len()` function. Here's a simple code snippet to calculate the mean of the list `[10, 20, 30]`:\n\n```python\n# List of numbers\nnumbers = [10, 20, 30]\n\n# Calculate the mean\nmean = sum(numbers) / len(numbers)\n\n# Print the result\nprint(\"Mean:\", mean)\n```\n\nWhen you run this code, it will output:\n\n```\nMean: 20.0\n```",
+        "expected": "20",
+        "latency": 2.288635015487671
+      }
+    ],
+    "doc_results": [
+      {
+        "task_id": "doc_01",
+        "summary": "The document is a sample PDF created for testing purposes, consisting of three pages filled with placeholder text, primarily using the \"Lorem ipsum\" format. It begins with a philosophical musing about the nature of page length and time, questioning whether pages of the same size can be considered long or short. The text then transitions into a series of Latin phrases that are commonly used as filler text in design and publishing. The content is repetitive, emphasizing various aspects of layout and design without conveying any specific information or narrative. Overall, it serves as a demonstration of PDF formatting rather than a substantive document.",
+        "criteria": [
+          "summary",
+          "no hallucination"
+        ],
+        "latency": 3.888126850128174
+      }
+    ],
+    "vision_results": [
+      {
+        "task_id": "vision_01",
+        "extracted_text": "",
+        "ground_truth": "Total",
+        "latency": 0.2683579921722412
+      }
+    ]
+  },
+  "evaluation": {
+    "web_results": 0.0,
+    "code_results": 0,
+    "vision_results": 0.0
+  }
+}
